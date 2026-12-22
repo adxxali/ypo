@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Playlist Organizer 3",
+  "version": "3.0.0",
+  "description": "A simple playlist organizer cause Youtube cant do shiitakemushrooms by themselves.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
